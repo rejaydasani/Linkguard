@@ -1,0 +1,34 @@
+# Dependencies - these are installed by Vercel
+node_modules/
+
+# Build artifacts that get regenerated
+.next/
+out/
+
+# Testing
+coverage/
+.nyc_output
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+
+# Environment files (not needed in deployment)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Git
+.git/
+.gitignore
+
